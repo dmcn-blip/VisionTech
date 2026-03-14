@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+body{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-interface{
+    width: 60%;
+    height: 200px;
+    background-color: black;
+}
+
+.painel-superior{
+    height: 45%;
+    display: flex;
+    
+    justify-content: space-between;
+    align-items: center;
+    font-weight: normal;
+    padding: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 25px;
+}
+
+.painel-superior p{
+    color: white;
+    font-size: 2rem;
+    font-weight: lighter;
+}
+
+.painel-superior p span{
+    font-size: 5rem;
+}
+
+
+.painel-superior .data{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-items: center;
+    color: white;
+
+}
+
+.painel-superior .data p {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.clima-container{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.clima-container img {
+    width: 25px;
+    height: auto; 
+    object-fit: contain;
+}
+
+.painel-inferior{
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    padding-top: 15px;
+}
+
+.painel-inferior img{
+    width: 50px;
+}
+
+.menu-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.menu-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s ease;
+}
+
+.menu-item:hover{
+    transform: translateY(-8px);
+}
